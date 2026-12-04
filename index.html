@@ -557,8 +557,8 @@ html.pager{scroll-snap-type:none}
   .hg h1{font-size:36px;margin-bottom:10px}
   .hg .sub{font-size:16px}
   .hg .eyebrow-h{font-size:12px;margin-bottom:10px}
-  .hg-roll{flex:1;min-height:0;align-items:center;margin:16px 0}
-  .roll{max-width:min(100%,calc(100svh - 430px));padding:10px 10px 8px;border-radius:24px}
+  .hg-roll{flex:1;min-height:0;align-items:center;justify-content:flex-start;margin:16px 0}
+  .roll{max-width:min(100%,calc(100svh - 405px));padding:10px 10px 8px;border-radius:24px}
   .roll-head{padding:2px 4px 8px;font-size:12px}
   .roll-foot{margin-top:8px;padding:8px 10px;font-size:12px}
   .hg-cta{margin-top:0}
@@ -581,6 +581,8 @@ html.pager{scroll-snap-type:none}
 .nav .pill.trust{gap:7px}
 .hg .note svg{display:none}
 @media (min-width:861px){.trust-m{display:none}}
+/* Phone: the privacy promise on its own line, then "Free to sort" (owner, 5 Dec 2026). */
+@media (max-width:860px){.trust-m{display:block}}
 @media (max-width:860px){.hg .note svg{display:block}}
 </style>
 </head>
